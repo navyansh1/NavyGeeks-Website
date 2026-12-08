@@ -1,6 +1,20 @@
 // Generated from src/data/projects.js (slug, title, kind, stack, isPrivate, frame)
 export const projects = [
   {
+    "slug": "dialsonic",
+    "title": "DialSonic",
+    "kind": "AI phone agent (Android app)",
+    "stack": [
+      "Kotlin",
+      "React Native",
+      "Gemini Live",
+      "MCP",
+      "Firebase"
+    ],
+    "isPrivate": false,
+    "frame": "none"
+  },
+  {
     "slug": "geoscout-iq",
     "title": "GeoScout IQ",
     "kind": "location intelligence web app",

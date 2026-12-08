@@ -120,6 +120,7 @@ A looping aurora video sits behind every page (`src/components/AuroraBackground.
 
 ## 📝 Recent changes
 
+- **DialSonic:** new featured project, first on the home page: an Android app that turns a phone and its SIM into an AI calling agent with Gemini Live. Page with flow, cost table and screenshots (`src/assets/projects/gallery/dialsonic/`); thumbnail is its link-preview image (`frame: "none"`).
 - **Background:** new animated aurora video background with film grain on every page (see Background). Removed the old purple glow.
 - **Certifications:** added AWS Certified Solutions Architect - Associate (Nov 2026). All certification cards are now the same size.
 - **Back button:** a Back link at the top and bottom of every page except home.

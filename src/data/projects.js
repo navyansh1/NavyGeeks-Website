@@ -1,3 +1,4 @@
+import thumb_dialsonic from "../assets/projects/thumbs/dialsonic.jpg";
 import thumb_geoscout_iq from "../assets/projects/thumbs/geoscout-iq.jpg";
 import thumb_cctv_iq_face_attendance from "../assets/projects/thumbs/cctv-iq-face-attendance.jpg";
 import thumb_ocr_engine_benchmark from "../assets/projects/thumbs/ocr-engine-benchmark.jpg";
@@ -23,6 +24,8 @@ import obd_past_trips from "../assets/projects/gallery/car-obd/past-trips.jpg";
 import obd_hidden_data from "../assets/projects/gallery/car-obd/hidden-data.jpg";
 import obd_my_car from "../assets/projects/gallery/car-obd/my-car.jpg";
 import obd_swift_live from "../assets/projects/gallery/car-obd/swift-live.jpg";
+import ds_home_inbox_spend from "../assets/projects/gallery/dialsonic/home-inbox-spend.jpg";
+import ds_ai_apps_features_settings from "../assets/projects/gallery/dialsonic/ai-apps-features-settings.jpg";
 
 import geoscoutDiagram from "../assets/diagrams/geoscout-iq.svg";
 import cctvIqDiagram from "../assets/diagrams/cctv-iq.svg";
@@ -55,6 +58,68 @@ import ocrDiagram from "../assets/diagrams/ocr-benchmark.svg";
  */
 export const projects = [
     // ---------------------------------------------------------------- featured
+    {
+        slug: "dialsonic",
+        featured: true,
+        kind: "AI phone agent (Android app)",
+        img: thumb_dialsonic,
+        title: "DialSonic - AI Phone Agent",
+        type: "MobileApplication",
+        platforms: ["Android"],
+        stack: ["Kotlin", "React Native", "Gemini Live", "MCP", "Firebase"],
+        siteLabel: "Website",
+        gallery: [
+            [ds_home_inbox_spend, "Home screen, the For you inbox and spend tracking"],
+            [ds_ai_apps_features_settings, "Connecting Claude or ChatGPT, call features and AI settings"],
+        ],
+        metaDescription:
+            "DialSonic turns an Android phone and its SIM into an AI calling agent. Gemini Live answers and places real calls, then reports back, for about ₹2 a minute.",
+        summary: "An Android app that turns your phone and its SIM into an AI calling agent. Gemini Live answers and places real calls, then reports back to you.",
+        facts: [
+            ["Problem", "Calling shops for prices and answering routine calls takes hours. Voice-bot services need a rented number, telephony and servers."],
+            ["What it does", "Answers and places real calls on your own Android phone and SIM. Call it from your number with a job like \"find 5 car battery shops in Chennai, get prices and negotiate\", and it calls them, then calls you back with a report."],
+            ["How it works", "A Kotlin service on the phone streams the call audio to Gemini Live. Firestore keeps calls, tasks and reports for the app and the web dashboard."],
+            ["Cost", "About ₹2 a minute for Gemini Live (₹1.3 to ₹3), plus your SIM plan. No telephony, number rental or server bills."],
+            ["Tech", "Kotlin, React Native, Expo SDK 58, Gemini Live, Gemini Flash, Google Places, Firebase, Cloud Run"],
+        ],
+        highlights: [
+            "Answers calls as your assistant in English, Hindi, Tamil and 70+ other languages, using your own notes",
+            "Owner mode: finds businesses on Google Maps, calls them in a batch, negotiates and calls you back with a written report",
+            "Campaigns: import an Excel or CSV sheet and it calls everyone on it, using the other columns as context",
+            "A \"For you\" inbox for callers who asked for you, missed calls and early hang-ups, plus bookings and caller memory",
+            "Claude or ChatGPT can hand it jobs through a private MCP link",
+            "Shows the cost of each call and stops for the day at a spend cap you set",
+        ],
+        tables: [
+            {
+                title: "Cost per minute of an AI phone call",
+                head: ["Setup", "Per minute", "Also pay for"],
+                rows: [
+                    ["DialSonic: Gemini Live on your phone", "About ₹2", "Your SIM plan"],
+                    ["A typical voice-bot stack", "About ₹12.5", "A rented phone number"],
+                ],
+            },
+        ],
+        details: [
+            "Android blocks normal apps from SIM call audio, so a small helper started once over Wireless debugging carries it; DialSonic restarts it after a reboot",
+            "Voice detection on the phone sends only speech to Gemini, because Gemini Live also bills silence",
+            "Calls it handles itself stay silent with the screen dark; calls that need you ring with a native call screen",
+            "Call scripts and screens update over the air with EAS Update; only native changes need a new APK",
+            "The only server left is a small Cloud Run relay for the Claude and ChatGPT connector",
+        ],
+        flow: [
+            ["A call", "someone calls, or you give it a job"],
+            ["On the phone", "Kotlin call service"],
+            ["Gemini Live", "talks on the call"],
+            ["Tools", "Google Places, your notes, bookings"],
+            ["Report", "app, web dashboard, a call back"],
+        ],
+        tags: ["AI phone agent", "AI calling", "voice AI", "Gemini Live", "Android", "Kotlin", "React Native", "Expo", "MCP", "Firebase"],
+        links: {
+            site: "https://dialsonic.web.app",
+            github: "https://github.com/navyansh1/DialSonic-AI-Phone-Agents",
+        },
+    },
     {
         slug: "geoscout-iq",
         thumbIsDiagram: true,

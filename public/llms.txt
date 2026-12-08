@@ -20,6 +20,7 @@
 
 ## Projects
 - [All projects](https://www.navygeeks.in/projects/)
+- [DialSonic](https://www.navygeeks.in/projects/dialsonic/): Android app that turns a phone and its SIM into an AI calling agent
 - [GeoScout IQ](https://www.navygeeks.in/projects/geoscout-iq/): location intelligence for banks and retailers
 - [CCTV IQ](https://www.navygeeks.in/projects/cctv-iq-face-attendance/): face-recognition attendance from CCTV
 - [VedicFlow](https://www.navygeeks.in/projects/vedicflow/): Hindu calendar and Panchang app
