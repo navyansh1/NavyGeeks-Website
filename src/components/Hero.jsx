@@ -142,9 +142,11 @@ const Hero = () => {
                                 <OrcidIcon size={32} className="md:w-10 md:h-10" />
                             </motion.a>
 
+                            {/* Resume button hidden on request:
                             <motion.button whileHover={{ scale: 1.4 }} type="button" aria-label="Resume" title="Resume" onClick={toggleResume} className="cursor-pointer bg-transparent border-none p-0 text-yellow-400">
                                 <FileText size={32} className="md:w-10 md:h-10" />
                             </motion.button>
+                            */}
                         </div>
                     </motion.div>
                 </motion.div>
