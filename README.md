@@ -126,7 +126,7 @@ A looping aurora video sits behind every page (`src/components/AuroraBackground.
 - **SEO:** crawlable nav links, shorter paper titles, all descriptions within 160 characters, `public/llms.txt` for AI search tools, a faster-loading hero photo, and smaller logos.
 - **Content:** an "About this project" section on 11 smaller project pages, a results table for the fraud project, "Where these skills are used" on Skills and "Beyond the classroom" on Education.
 
-- **Research pages:** each of the 5 papers has an architecture diagram, a flowchart, results tables and plain-language key points. Added the IECS 2026 paper *On-Demand Multimodal RAG*.
+- **Research pages:** each of the 5 papers has an architecture diagram, a flowchart, results tables and plain-language key points. Added the IECS 2026 paper *On-Demand Multimodal RAG*. Its IEEE Xplore link and DOI are now on the site.
 - **CCTV IQ:** updated for the two-camera setup: first and last sighting on either camera, time inside minus breaks, a glass-zone mask, a score floor fitted to real data, a process supervisor, and *Ask Iris* (plain-English questions answered with Claude on AWS Bedrock). New diagram.
 - **Discount Spend Optimization:** updated for the Databricks pipeline: one Excel config, 18 product lines, elasticity buckets, a two-model track for competing packs, MLflow tracking and a P&L simulator. New diagram.
 - **Thumbnails:** VedicFlow and Bill Sonic back to their original images; GeoScout IQ uses its architecture diagram, drawn in the GeoScout app's own colours (light theme, Ganit indigo and orange).
