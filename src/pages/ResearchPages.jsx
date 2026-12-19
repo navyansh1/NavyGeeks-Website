@@ -48,7 +48,7 @@ export function ResearchIndexPage() {
                 itemListElement: papers.map((paper, i) => ({
                     '@type': 'ListItem',
                     position: i + 1,
-                    url: absoluteUrl(`/research/${paper.slug}`),
+                    url: paper.ieeeOnly ? paper.link : absoluteUrl(`/research/${paper.slug}`),
                     name: paper.title,
                 })),
             },
@@ -67,9 +67,15 @@ export function ResearchIndexPage() {
                 {papers.map((paper) => (
                     <li key={paper.slug} className="bg-gray-800/50 rounded-lg border border-gray-700 hover:border-yellow-500/50 transition-colors p-4 md:p-5 max-w-[750px]">
                         <h2 className="text-base md:text-lg font-semibold text-gray-200 leading-snug">
-                            <Link to={pagePath(`research/${paper.slug}`)} className="hover:text-yellow-400 transition-colors">
-                                {paper.title}
-                            </Link>
+                            {paper.ieeeOnly ? (
+                                <a href={paper.link} target="_blank" rel="noopener noreferrer" className="hover:text-yellow-400 transition-colors">
+                                    {paper.title}
+                                </a>
+                            ) : (
+                                <Link to={pagePath(`research/${paper.slug}`)} className="hover:text-yellow-400 transition-colors">
+                                    {paper.title}
+                                </Link>
+                            )}
                         </h2>
                         <p className="mt-2 text-sm text-gray-400">{paper.venue} &middot; {paper.date}</p>
                         <Tags tags={paper.tags} />

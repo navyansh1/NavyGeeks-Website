@@ -19,6 +19,7 @@ export const papers = [
     location: "Bhopal, India",
     doi: "10.1109/IECS69817.2026.11824269",
     link: "https://ieeexplore.ieee.org/document/11824269",
+    ieeeOnly: true, // no own page: site links and /research/<slug>/ go straight to IEEE (see vercel.json)
     tags: ["Generative AI", "Multimodal RAG", "Document AI", "LLM Cost Optimization", "Gemini", "FAISS"],
     metaDescription:
       "IEEE paper: On-Demand Multimodal RAG answers questions on diagram-heavy PDFs at 94.2% accuracy and cuts LLM cost 97.3% by rendering only needed pages.",

@@ -25,10 +25,12 @@ const Research = () => {
             <Reveal key={paper.slug} width="100%">
               <div
                 className='group cursor-pointer bg-gray-800/50 rounded-lg shadow-lg border border-gray-700 hover:border-yellow-500/50 transition-all duration-300 overflow-hidden max-w-[750px] w-full mx-auto p-4 md:p-5'
-                onClick={() => navigate(to)}
+                onClick={() => (paper.ieeeOnly ? window.open(paper.link, "_blank", "noopener,noreferrer") : navigate(to))}
               >
                 <h3 className='text-base md:text-lg font-semibold text-gray-200 leading-snug group-hover:text-yellow-400 transition-colors'>
-                  <Link to={to} onClick={(e) => e.stopPropagation()}>{paper.title}</Link>
+                  {paper.ieeeOnly
+                    ? <a href={paper.link} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>{paper.title}</a>
+                    : <Link to={to} onClick={(e) => e.stopPropagation()}>{paper.title}</Link>}
                 </h3>
 
                 <div className='mt-2 flex flex-col gap-1'>

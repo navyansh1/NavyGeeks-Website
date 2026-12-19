@@ -1,3 +1,15 @@
 {
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/research/on-demand-multimodal-rag-selective-page-rendering",
+      "destination": "https://ieeexplore.ieee.org/document/11824269",
+      "permanent": false
+    },
+    {
+      "source": "/research/on-demand-multimodal-rag-selective-page-rendering/",
+      "destination": "https://ieeexplore.ieee.org/document/11824269",
+      "permanent": false
+    }
+  ]
 }

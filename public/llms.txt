@@ -12,7 +12,7 @@
 
 ## Research (IEEE)
 - [All publications](https://www.navygeeks.in/research/)
-- [On-Demand Multimodal RAG](https://www.navygeeks.in/research/on-demand-multimodal-rag-selective-page-rendering/)
+- [On-Demand Multimodal RAG](https://ieeexplore.ieee.org/document/11824269)
 - [Selective Embedding Updates for RAG Vector Databases](https://www.navygeeks.in/research/selective-embedding-update-rag-vector-database/)
 - [Otitis Media Diagnosis with Deep Neural Networks](https://www.navygeeks.in/research/otitis-media-diagnosis-deep-neural-networks/)
 - [EfficientNet-DR: Diabetic Retinopathy Detection](https://www.navygeeks.in/research/efficientnet-dr-diabetic-retinopathy-detection/)

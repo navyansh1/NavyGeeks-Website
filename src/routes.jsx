@@ -26,7 +26,7 @@ export const routes = [
             {
                 path: 'research/:slug',
                 element: <PaperPage />,
-                getStaticPaths: () => papers.map((p) => `research/${p.slug}`),
+                getStaticPaths: () => papers.filter((p) => !p.ieeeOnly).map((p) => `research/${p.slug}`),
             },
             { path: 'projects', element: <ProjectsIndexPage /> },
             {
