@@ -10,6 +10,16 @@
       "source": "/research/on-demand-multimodal-rag-selective-page-rendering/",
       "destination": "https://ieeexplore.ieee.org/document/11824269",
       "permanent": false
+    },
+    {
+      "source": "/qr",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/qr/",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
