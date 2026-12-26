@@ -213,7 +213,6 @@ export function ProjectPage() {
                 />
             )}
 
-            <h2 className={h2Class}>At a glance</h2>
             <FactsTable rows={facts} />
 
             {project.about && (
