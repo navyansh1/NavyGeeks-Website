@@ -21,6 +21,7 @@
 ## Projects
 - [All projects](https://www.navygeeks.in/projects/)
 - [DialSonic](https://www.navygeeks.in/projects/dialsonic/): AI receptionist that answers a shop's calls and WhatsApp on its own phone (https://dialsonic.navygeeks.in/)
+- [PhoneReach](https://www.navygeeks.in/projects/phonereach/): see and control your own Android phone from any browser (https://phonereach.navygeeks.in/)
 - [GeoScout IQ](https://www.navygeeks.in/projects/geoscout-iq/): location intelligence for banks and retailers
 - [CCTV IQ](https://www.navygeeks.in/projects/cctv-iq-face-attendance/): face-recognition attendance from CCTV
 - [VedicFlow](https://www.navygeeks.in/projects/vedicflow/): Hindu calendar and Panchang app

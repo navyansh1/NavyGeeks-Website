@@ -5,6 +5,7 @@ import thumb_masker_pii_redaction from "../assets/projects/thumbs/masker-pii-red
 import thumb_discount_spend_optimization from "../assets/projects/thumbs/discount-spend-optimization.jpg";
 import thumb_vedicflow from "../assets/projects/thumbs/vedicflow.jpg";
 import thumb_dialsonic from "../assets/projects/thumbs/dialsonic.jpg";
+import thumb_phonereach from "../assets/projects/thumbs/phonereach.jpg";
 import thumb_bill_sonic from "../assets/projects/thumbs/bill-sonic.jpg";
 import thumb_fmcg_demand_forecasting from "../assets/projects/thumbs/fmcg-demand-forecasting.jpg";
 import thumb_credit_card_fraud_detection_bfsi from "../assets/projects/thumbs/credit-card-fraud-detection-bfsi.jpg";
@@ -93,6 +94,44 @@ export const projects = [
         siteLabel: "Visit DialSonic",
         links: {
             site: "https://dialsonic.navygeeks.in/",
+        },
+    },
+    {
+        slug: "phonereach",
+        featured: true,
+        demo: true,
+        isPrivate: true,
+        kind: "phone remote control app",
+        img: thumb_phonereach,
+        title: "PhoneReach - Your Phone in Any Browser",
+        type: "MobileApplication",
+        platforms: ["Android"],
+        stack: ["Go", "Kotlin", "WebRTC"],
+        metaDescription:
+            "PhoneReach lets you see and control your own Android phone from any browser: touch, type, copy and send files through a private link and a PIN.",
+        summary: "An Android app that lets you see and control your own phone from any browser, through a private link and a PIN.",
+        facts: [
+            ["Problem", "Your phone is at home or in another room, and you need something on it."],
+            ["What it does", "Shows the phone's screen live in a browser, with touch, typing, sound, copy and paste, and files."],
+            ["Built for", "People who want to reach their own Android phone from a computer, a tablet or another phone"],
+            ["Tech", "Go program and Kotlin app on the phone, live video over WebRTC, one web page in the browser"],
+        ],
+        highlights: [
+            "Everything runs on the phone: no computer to keep on, no root",
+            "Direct connection between phone and browser when possible",
+            "A 4-digit PIN that locks after five wrong tries",
+            "Session history on the phone, and one tap to end a session",
+        ],
+        flow: [
+            ["Set up once", "three steps in the app"],
+            ["Open the link", "in any browser"],
+            ["Enter the PIN", "only you know it"],
+            ["Use the phone", "touch, type, files"],
+        ],
+        tags: ["PhoneReach", "Android remote control", "control phone from browser", "screen mirroring", "WebRTC", "Go", "Kotlin", "Android"],
+        siteLabel: "Visit PhoneReach",
+        links: {
+            site: "https://phonereach.navygeeks.in/",
         },
     },
     {
