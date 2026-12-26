@@ -4,6 +4,7 @@ import thumb_ocr_engine_benchmark from "../assets/projects/thumbs/ocr-engine-ben
 import thumb_masker_pii_redaction from "../assets/projects/thumbs/masker-pii-redaction.jpg";
 import thumb_discount_spend_optimization from "../assets/projects/thumbs/discount-spend-optimization.jpg";
 import thumb_vedicflow from "../assets/projects/thumbs/vedicflow.jpg";
+import thumb_dialsonic from "../assets/projects/thumbs/dialsonic.jpg";
 import thumb_bill_sonic from "../assets/projects/thumbs/bill-sonic.jpg";
 import thumb_fmcg_demand_forecasting from "../assets/projects/thumbs/fmcg-demand-forecasting.jpg";
 import thumb_credit_card_fraud_detection_bfsi from "../assets/projects/thumbs/credit-card-fraud-detection-bfsi.jpg";
@@ -55,6 +56,45 @@ import ocrDiagram from "../assets/diagrams/ocr-benchmark.svg";
  */
 export const projects = [
     // ---------------------------------------------------------------- featured
+    {
+        slug: "dialsonic",
+        featured: true,
+        demo: true,
+        isPrivate: true,
+        kind: "AI receptionist app",
+        img: thumb_dialsonic,
+        title: "DialSonic - AI Receptionist for Shops",
+        type: "MobileApplication",
+        platforms: ["Android"],
+        stack: ["React Native", "Kotlin", "Firebase"],
+        metaDescription:
+            "DialSonic is an AI receptionist that answers a shop's calls and WhatsApp on its own Android phone and number, and takes bookings.",
+        summary: "An AI receptionist that answers a shop's calls and WhatsApp on its own phone and number, and takes bookings.",
+        facts: [
+            ["Problem", "Small shops lose customers when nobody can pick up the phone."],
+            ["What it does", "Answers calls, replies on WhatsApp, books appointments, sends price lists and gives the owner a summary of every call."],
+            ["Built for", "Clinics, salons, restaurants, coaching classes and other local shops"],
+            ["Languages", "Hindi, Tamil, Telugu, English and more"],
+            ["Tech", "Expo and React Native app, native Kotlin call engine, Firebase, React dashboard"],
+        ],
+        highlights: [
+            "Works with the shop's own SIM: no new number and no call forwarding",
+            "Answers only from the details the shop gives it",
+            "Rings the shop as usual when the AI can't take a call",
+            "Web dashboard with calls, chats and bookings",
+        ],
+        flow: [
+            ["Customer calls", "the shop's own number"],
+            ["AI answers", "in the caller's language"],
+            ["Books", "a table or an appointment"],
+            ["Owner sees", "a summary and the transcript"],
+        ],
+        tags: ["DialSonic", "AI receptionist", "AI calling agent", "AI voice agent", "WhatsApp assistant", "appointment booking", "Android", "React Native", "Kotlin", "Firebase"],
+        siteLabel: "Visit DialSonic",
+        links: {
+            site: "https://dialsonic.navygeeks.in/",
+        },
+    },
     {
         slug: "geoscout-iq",
         thumbIsDiagram: true,

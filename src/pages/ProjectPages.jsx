@@ -70,7 +70,7 @@ export function ProjectsIndexPage() {
     const close = useCallback(() => setOpen(null), []);
     const crumbs = [{ name: 'Home', path: '/' }, { name: 'Projects', path: '/projects' }];
     const description =
-        'Projects by Navyansh Kothari: GeoScout IQ, CCTV IQ face-ID attendance, an OCR benchmark, Masker PII redaction, discount optimization, VedicFlow and more.';
+        'Projects by Navyansh Kothari: DialSonic AI receptionist, GeoScout IQ, CCTV IQ face-ID attendance, an OCR benchmark, Masker PII redaction, VedicFlow and more.';
 
     const schema = [
         {
