@@ -37,9 +37,7 @@ import ocrDiagram from "../assets/diagrams/ocr-benchmark.svg";
  *
  * featured    shown in the main grid; the rest sit in a collapsed "More projects" list
  * demo        show the live site as a "Live demo" row in the table
- * isPrivate   code is in a private repo: no GitHub link, the page says so
  * summary     one line, shown as the first row of the "At a glance" table
- * repoName    optional repository name to mention (never linked)
  * flow        [step, note] pairs drawn as a flowchart
  * facts       [label, value] rows for the "At a glance" table
  * highlights  "Key points" bullets
@@ -61,7 +59,6 @@ export const projects = [
         slug: "dialsonic",
         featured: true,
         demo: true,
-        isPrivate: true,
         kind: "AI receptionist app",
         img: thumb_dialsonic,
         title: "DialSonic - AI Receptionist for Shops",
@@ -100,7 +97,6 @@ export const projects = [
         slug: "phonereach",
         featured: true,
         demo: true,
-        isPrivate: true,
         kind: "phone remote control app",
         img: thumb_phonereach,
         title: "PhoneReach - Your Phone in Any Browser",
@@ -199,7 +195,6 @@ export const projects = [
         slug: "cctv-iq-face-attendance",
         thumbIsDiagram: true,
         featured: true,
-        isPrivate: true,
         kind: "computer vision system",
         img: thumb_cctv_iq_face_attendance,
         title: "CCTV IQ - Face ID Attendance",
@@ -282,7 +277,6 @@ export const projects = [
     {
         slug: "vedicflow",
         featured: true,
-        isPrivate: true,
         kind: "mobile app (iOS & Android)",
         img: thumb_vedicflow,
         title: "VedicFlow - Hindu Calendar & Panchang",
@@ -408,8 +402,6 @@ export const projects = [
         slug: "ocr-engine-benchmark",
         thumbIsDiagram: true,
         featured: true,
-        isPrivate: true,
-        repoName: "OCR_Research",
         kind: "OCR research study",
         img: thumb_ocr_engine_benchmark,
         title: "OCR Engine Benchmark for Indian Loan Documents",
@@ -475,7 +467,6 @@ export const projects = [
     {
         slug: "bill-sonic",
         featured: true,
-        isPrivate: true,
         kind: "point-of-sale app",
         img: thumb_bill_sonic,
         title: "Bill Sonic - Mobile POS App",
@@ -514,7 +505,6 @@ export const projects = [
         slug: "discount-spend-optimization",
         thumbIsDiagram: true,
         featured: true,
-        isPrivate: true,
         kind: "machine learning pipeline",
         img: thumb_discount_spend_optimization,
         title: "Discount Spend Optimization",

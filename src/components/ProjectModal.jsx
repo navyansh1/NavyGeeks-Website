@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, ExternalLink, Github, Apple, Play, Lock, ArrowRight } from 'lucide-react';
+import { X, ExternalLink, Github, Apple, Play, ArrowRight } from 'lucide-react';
 import Flow from './Flow';
 import { pagePath } from '../data/site';
 
@@ -97,10 +97,6 @@ const ProjectModal = ({ project, onClose }) => {
                                     <a href={project.links.github} target="_blank" rel="noopener noreferrer" className={`${btn} bg-slate-700 text-gray-200 hover:bg-slate-600`}><Github size={16} /> GitHub</a>
                                 )}
                             </div>
-
-                            {project.isPrivate && (
-                                <span className='flex items-center gap-1.5 text-xs text-gray-400'><Lock size={12} /> Private code</span>
-                            )}
                         </div>
                     </motion.div>
                 </motion.div>

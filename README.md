@@ -57,7 +57,7 @@ All content lives in `src/data/`. Adding an entry there creates its page, sitema
 
 | File | Holds |
 |---|---|
-| `projects.js` | Projects. `featured` projects show first; the home page shows the first 6. `isPrivate` hides links; `repoName` names a private repo without linking it; `demo` adds a live-demo row. |
+| `projects.js` | Projects. `featured` projects show first; the home page shows the first 6. `demo` adds a live-demo row. |
 | `research.js` | Papers (newest first): venue, DOI, IEEE link, facts, flow, key points, results tables, diagram, details. `authors` feeds Google Scholar tags only; pages don't print it. A paper without `link` hides the IEEE button. |
 | `certifications.js` | Certificates |
 | `site.js` | Domain (`https://www.navygeeks.in`), name, socials, schema helpers. Keep `vite.config.js` in sync if the domain changes. |

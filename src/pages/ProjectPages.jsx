@@ -1,6 +1,6 @@
 import React, { useState, useCallback, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import { Github, ExternalLink, Apple, Play, Lock, X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Github, ExternalLink, Apple, Play, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import Seo from '../components/Seo';
 import Breadcrumbs from '../components/Breadcrumbs';
 import ProjectGrid from '../components/ProjectGrid';
@@ -179,7 +179,6 @@ export function ProjectPage() {
                 {site.replace(/^https?:\/\//, '').replace(/\/$/, '')}
             </a>
         )]] : []),
-        ...(project.repoName ? [['Code', `${project.repoName} (private repository)`]] : []),
     ];
 
 
@@ -277,12 +276,6 @@ export function ProjectPage() {
             {project.details && <Details items={project.details} />}
 
             {project.tags && <TagList tags={project.tags} />}
-
-            {project.isPrivate && (
-                <p className="mt-6 flex items-center gap-2 text-sm text-gray-400">
-                    <Lock size={14} className="flex-shrink-0" /> The code for this project is private{hasLinks ? '.' : ', so there is no public link.'}
-                </p>
-            )}
 
             {hasLinks && (
                 <div className="mt-6 flex flex-wrap gap-3">

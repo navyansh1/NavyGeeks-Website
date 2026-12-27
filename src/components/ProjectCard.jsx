@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Lock } from 'lucide-react';
 import { pagePath } from '../data/site';
 
 // Quick-view pop-up (ProjectModal) on click. Off for now: a click opens the project's own page.
@@ -36,11 +35,6 @@ const ProjectCard = ({ project, headingLevel = 'h3', onOpen }) => {
                 </Heading>
                 <span className='text-xs uppercase tracking-wide font-medium text-gray-400'>{project.kind}</span>
                 <div className='mt-auto flex flex-wrap items-center gap-1.5 pt-1'>
-                    {project.isPrivate && (
-                        <span className='inline-flex items-center gap-1 text-[11px] leading-none font-medium text-gray-300 bg-gray-700/60 rounded-full px-2 py-1'>
-                            <Lock size={11} /> Private code
-                        </span>
-                    )}
                     {project.stack.slice(0, 3).map((tech) => (
                         <span key={tech} className='text-[11px] leading-none font-medium text-yellow-400 bg-yellow-500/10 border border-yellow-500/30 rounded-full px-2 py-1'>
                             {tech}
