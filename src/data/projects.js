@@ -507,7 +507,7 @@ export const projects = [
         ],
         tags: ["POS app", "billing software", "GST invoice", "inventory management", "barcode scanner", "retail app", "React Native", "Expo", "Firebase"],
         links: {
-            site: "https://billsonic.vercel.app/",
+            site: "https://billsonic.navygeeks.in/",
         },
     },
     {
