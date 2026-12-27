@@ -14,6 +14,13 @@ const exploreLinks = [
     { to: 'about', label: 'About' },
 ];
 
+// The apps' own websites: people and search engines find them from every page.
+const apps = [
+    { href: 'https://dialsonic.navygeeks.in/', label: 'DialSonic' },
+    { href: 'https://phonereach.navygeeks.in/', label: 'PhoneReach' },
+    { href: 'https://billsonic.navygeeks.in/', label: 'Bill Sonic' },
+];
+
 const socials = [
     { href: SOCIAL_LINKS.github, label: 'GitHub', Icon: Github },
     { href: SOCIAL_LINKS.instagram, label: 'Instagram', Icon: Instagram },
@@ -43,19 +50,32 @@ const Footer = () => {
                 </div>
             </div>
 
-            <nav aria-label="Explore" className='flex flex-wrap gap-x-6 gap-y-2 xl:flex-nowrap xl:gap-x-7'>
-                {exploreLinks.map((link) => (
-                    <Link
-                        key={link.to}
-                        to={pagePath(link.to)}
-                        className='text-sm md:text-base text-gray-300 hover:text-yellow-400 transition whitespace-nowrap'
-                    >
-                        {link.label}
-                    </Link>
-                ))}
-            </nav>
+            <div className='flex flex-col gap-4 xl:gap-2 xl:items-center'>
+                <nav aria-label="Explore" className='flex flex-wrap gap-x-6 gap-y-2 xl:flex-nowrap xl:gap-x-7'>
+                    {exploreLinks.map((link) => (
+                        <Link
+                            key={link.to}
+                            to={pagePath(link.to)}
+                            className='text-sm md:text-base text-gray-300 hover:text-yellow-400 transition whitespace-nowrap'
+                        >
+                            {link.label}
+                        </Link>
+                    ))}
+                </nav>
+                <nav aria-label="My apps" className='flex flex-wrap gap-x-6 gap-y-2 xl:flex-nowrap'>
+                    {apps.map(({ href, label }) => (
+                        <a
+                            key={label}
+                            href={href}
+                            className='text-sm md:text-base text-yellow-500 hover:text-yellow-400 transition whitespace-nowrap'
+                        >
+                            {label}
+                        </a>
+                    ))}
+                </nav>
+            </div>
 
-            <p className='text-yellow-500 text-sm md:text-base whitespace-nowrap'>
+            <p className='text-gray-300 text-sm md:text-base whitespace-nowrap'>
                 © 2026 NavyGeeks
             </p>
         </footer>
