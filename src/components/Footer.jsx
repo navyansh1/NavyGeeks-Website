@@ -19,6 +19,7 @@ const apps = [
     { href: 'https://dialsonic.navygeeks.in/', label: 'DialSonic' },
     { href: 'https://phonereach.navygeeks.in/', label: 'PhoneReach' },
     { href: 'https://billsonic.navygeeks.in/', label: 'Bill Sonic' },
+    { href: 'https://www.vedicflow.co.in/', label: 'Vedic Flow' },
 ];
 
 const socials = [
